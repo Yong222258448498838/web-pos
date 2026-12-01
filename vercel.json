@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "version": 2,
+  "functions": {
+    "api/index.js": {
+      "maxDuration": 15,
+      "includeFiles": "{index.html,robots.txt,sitemap.xml,site.webmanifest,favicon.ico,favicon.svg,favicon-48x48.png,favicon-96x96.png,apple-touch-icon.png,icon-192.png,icon-512.png,og-image.png,bakong-logo.png,vopos-hardware-bundle.jpg}"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api/index.js"
+    }
+  ]
+}
